@@ -1,0 +1,50 @@
+# Configuración básica de Doxygen
+PROJECT_NAME           = "Práctica 4 - Árboles Binarios de Búsqueda"
+PROJECT_NUMBER         = 1.0
+PROJECT_BRIEF          =  "Sistema de gestión de eventos utilizando árboles binarios de búsqueda"
+
+OUTPUT_DIRECTORY       = doc
+CREATE_SUBDIRS         = NO
+
+# Lenguaje de salida
+OUTPUT_LANGUAGE        = Spanish
+
+# Generar HTML
+GENERATE_HTML          = YES
+HTML_OUTPUT            = html
+HTML_FILE_EXTENSION    = .html
+GENERATE_TREEVIEW      = YES
+
+# Generar LaTeX
+GENERATE_LATEX         = NO
+
+# Extraer información
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = YES
+EXTRACT_STATIC         = YES
+
+# Directorios de entrada
+INPUT                  = include src
+RECURSIVE              = YES
+
+# Extensiones de archivo
+FILE_PATTERNS          = *.h *.hpp *.cpp *.c
+
+# Buscar en subdirectorios
+RECURSIVE              = YES
+
+# Incluir gráficos de llamadas
+CALL_GRAPH             = YES
+CALLER_GRAPH           = YES
+
+# Documentar miembros no documentados
+HIDE_UNDOC_MEMBERS     = NO
+HIDE_UNDOC_CLASSES     = NO
+
+# Configuración para C++
+OPTIMIZE_OUTPUT_FOR_C  = NO
+BUILTIN_STL_SUPPORT    = YES
+
+# Referencias cruzadas
+REFERENCES_LINK_SOURCE = YES
+SOURCE_BROWSER         = YES

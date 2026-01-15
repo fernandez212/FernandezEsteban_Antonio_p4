@@ -1,0 +1,16 @@
+digraph "ArbolEventos"
+{
+ // LATEX_PDF_SIZE
+  edge [fontname="Helvetica",fontsize="10",labelfontname="Helvetica",labelfontsize="10"];
+  node [fontname="Helvetica",fontsize="10",shape=record];
+  Node1 [label="ArbolEventos",height=0.2,width=0.4,color="black", fillcolor="grey75", style="filled", fontcolor="black",tooltip="Tipo de dato abstracto que representa un árbol binario de búsqueda."];
+  Node2 -> Node1 [dir="back",color="darkorchid3",fontsize="10",style="dashed",label=" raiz" ,fontname="Helvetica"];
+  Node2 [label="Nodo",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$structNodo.html",tooltip="Nodo del árbol binario de búsqueda."];
+  Node3 -> Node2 [dir="back",color="darkorchid3",fontsize="10",style="dashed",label=" evento" ,fontname="Helvetica"];
+  Node3 [label="Evento",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classEvento.html",tooltip="Tipo de dato abstracto que representa un evento."];
+  Node4 -> Node3 [dir="back",color="darkorchid3",fontsize="10",style="dashed",label=" descripcion" ,fontname="Helvetica"];
+  Node4 [label="std::string",height=0.2,width=0.4,color="grey75", fillcolor="white", style="filled",tooltip="STL class."];
+  Node5 -> Node4 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node5 [label="std::basic_string\<\l char \>",height=0.2,width=0.4,color="grey75", fillcolor="white", style="filled",tooltip="STL class."];
+  Node2 -> Node2 [dir="back",color="darkorchid3",fontsize="10",style="dashed",label=" der\nizq" ,fontname="Helvetica"];
+}

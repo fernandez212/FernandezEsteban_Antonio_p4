@@ -1,0 +1,12 @@
+digraph "ArbolEventos::copiarRecursivo"
+{
+ // LATEX_PDF_SIZE
+  edge [fontname="Helvetica",fontsize="10",labelfontname="Helvetica",labelfontsize="10"];
+  node [fontname="Helvetica",fontsize="10",shape=record];
+  rankdir="RL";
+  Node1 [label="ArbolEventos::copiarRecursivo",height=0.2,width=0.4,color="black", fillcolor="grey75", style="filled", fontcolor="black",tooltip="Copia un árbol (recursivo)"];
+  Node1 -> Node2 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node2 [label="ArbolEventos::ArbolEventos",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classArbolEventos.html#a32f4955ea7cf6e314c7436392fb8fd02",tooltip="Constructor de copia."];
+  Node1 -> Node3 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node3 [label="ArbolEventos::operator=",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classArbolEventos.html#ab7e31a12da71bcd39dd4dc4f50613a51",tooltip="Operador de asignación."];
+}

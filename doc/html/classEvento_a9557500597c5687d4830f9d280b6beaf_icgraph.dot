@@ -1,0 +1,23 @@
+digraph "Evento::getAnio"
+{
+ // LATEX_PDF_SIZE
+  edge [fontname="Helvetica",fontsize="10",labelfontname="Helvetica",labelfontsize="10"];
+  node [fontname="Helvetica",fontsize="10",shape=record];
+  rankdir="RL";
+  Node1 [label="Evento::getAnio",height=0.2,width=0.4,color="black", fillcolor="grey75", style="filled", fontcolor="black",tooltip="Obtiene el año del evento."];
+  Node1 -> Node2 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node2 [label="ArbolEventos::buscarRecursivo",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classArbolEventos.html#a6f7ca2c0d29ffc6c2ea839303c585712",tooltip="Busca un evento por fecha (recursivo)"];
+  Node2 -> Node3 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node3 [label="ArbolEventos::buscar",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classArbolEventos.html#aa6aeb667d96f8071fc69a5f6368034e0",tooltip="Busca un evento por fecha."];
+  Node3 -> Node4 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node4 [label="buscarEvento",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$main_8cpp.html#a908ebecdd431f82a5dd7618df563d21b",tooltip=" "];
+  Node4 -> Node5 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node5 [label="main",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4",tooltip=" "];
+  Node1 -> Node6 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node6 [label="ArbolEventos::eliminarRecursivo",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classArbolEventos.html#ab77e47cb820354552eaebb38846b681d",tooltip="Elimina un nodo del árbol (recursivo)"];
+  Node6 -> Node7 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node7 [label="ArbolEventos::eliminar",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classArbolEventos.html#a12779ddc7f6be5b28fcb6ef2c1d7e78f",tooltip="Elimina un evento por fecha."];
+  Node7 -> Node8 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+  Node8 [label="eliminarEvento",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$main_8cpp.html#aeb678c0bd462bd58ad79666e33ee3a07",tooltip=" "];
+  Node8 -> Node5 [dir="back",color="midnightblue",fontsize="10",style="solid",fontname="Helvetica"];
+}

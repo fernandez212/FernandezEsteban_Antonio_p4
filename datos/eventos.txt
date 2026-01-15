@@ -1,0 +1,7 @@
+21 9 2025 Inicio del curso academico
+30 9 2025 Primer control parcial
+12 10 2025 Examen de Estructura de Datos
+15 10 2025 Segundo parcial
+5 11 2025 Entrega practica de arboles binarios
+1 12 2025 Presentacion del proyecto final
+15 1 2026 Examen final del primer cuatrimestre
